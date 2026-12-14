@@ -1,0 +1,23 @@
+Explication code python
+
+Pour que le code fonctionne, il faut installer le package "dbus-next"
+
+"""
+pip install dbus-next
+"""
+
+
+Ensuite, pour l'utiliser, il faut connecter un telephone (je n'ai pus tester qu'avec un seul telephone)
+Executer notre script :
+"""
+python3 bt_gerer_play_pause.py
+"""
+
+On a alors la possiblité de taper des commandes avec l'@mac du telephone pour mettre en pause la musique, la relancer ou la mettre en pause.
+On a aussi la possiblité de voir quel musique est joué, le moment ou on est de la musique ...
+
+L'idée est d'avoir des fonctions python qui permettent d'agir sur le bt et de les tester.
+
+=> le fonctionnemnet :
+- On utilise un manager pour gerer les appels a BlueZ, pour interagir avec les peripheriques BT 
+- BlueZ est une pile de protocol bt pour linux, nous l'utilisons pour avoir acces aux valeurs de la piste audio et envoyer des requetes au telephone
